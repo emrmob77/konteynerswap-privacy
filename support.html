@@ -1,47 +1,116 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Konteyner Swap — Support</title>
-<style>
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem; color: #1c1c1e; line-height: 1.6; }
-  h1 { border-bottom: 1px solid #ddd; padding-bottom: .5rem; }
-  h2 { margin-top: 2rem; }
-  .lang-switch { text-align: right; margin-bottom: 1rem; }
-  .lang-switch a { text-decoration: none; color: #C8511F; font-weight: 600; margin-left: 1rem; }
-  section { display: none; }
-  section:target { display: block; }
-  section#en { display: block; }
-  section:target ~ section#en { display: none; }
-  section#tr:target { display: block; }
-  ul { padding-left: 1.2rem; }
-  .updated { color: #888; font-size: .9rem; }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Kargello · Game support / Oyun desteği</title>
+  <style>
+    * { box-sizing: border-box }
+    body {
+      margin: 0;
+      background: #faf9f5;
+      color: #173649;
+      font: 1.0625rem/1.64 system-ui, sans-serif;
+      overflow-wrap: anywhere;
+    }
+    article { min-height: 100vh }
+    #tr, #tr:target ~ #en { display: none }
+    #tr:target { display: block }
+    header { color: white; background: #12354a; border-bottom: 4px solid #ec9a59 }
+    nav, .content { max-width: 46rem; margin: auto; padding: 0 1.25rem }
+    nav { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .25rem; padding-block: .6rem }
+    nav strong { font-size: 1.35rem; letter-spacing: -.035em }
+    nav strong::before {
+      content: ""; display: inline-block; margin-right: .5rem; width: 1.4rem; height: .85rem;
+      border: 2px solid #ffb881; background: repeating-linear-gradient(90deg, #ffb881 0 2px, transparent 2px 6px);
+      border-radius: 2px;
+    }
+    a { color: #005e66; text-underline-offset: .18em; font-weight: 600 }
+    a:hover { text-decoration-thickness: .15em }
+    a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px }
+    nav a { color: #bcf6e6; padding-block: .55rem }
+    .content { padding-block: clamp(1.5rem, 5vw, 3rem) 3rem }
+    h1, h2 { line-height: 1.22; text-wrap: balance }
+    h1 { font-size: clamp(2rem, 6vw, 3rem); letter-spacing: -.035em; margin: 0 }
+    h2 { margin: 1.8em 0 .45em; font-size: 1.25rem }
+    p { margin: .55em 0 1em }
+    .meta { font-size: .93rem; color: #486272; margin-bottom: 1.5rem }
+    .lead { border-left: .25rem solid #22756c; background: #e4f1eb; padding: 1rem 1.2rem }
+    footer { margin-top: 2.25rem; padding-top: 1rem; border-top: 1px solid #b5c9cb }
+    @media print {
+      nav a, footer { display: none }
+      header { color: inherit; background: transparent }
+      h2 { break-after: avoid }
+    }
+  </style>
 </head>
 <body>
-<div class="lang-switch"><a href="#en">English</a><a href="#tr">Türkçe</a></div>
-<section id="tr">
-<h1>Destek — Konteyner Swap</h1>
-<p>Konteyner Swap ile ilgili yardım için <a href="mailto:emrmob7@gmail.com">emrmob7@gmail.com</a> adresine yazın. Cihaz modelinizi, iOS sürümünüzü ve sorunuz bir bölümle ilgiliyse bölüm numarasını ekleyin. Genellikle 2 iş günü içinde yanıt veririz.</p>
-<h2>Sık sorulanlar</h2>
-<ul>
-<li><strong>Satın aldığım ürün gelmedi.</strong> Oyunda Mağaza'yı açıp en alttaki Satın alımları geri yükle'ye dokunun. Yine görünmezse satın alma tarihiyle bize yazın.</li>
-<li><strong>İlerlemem nerede saklanıyor?</strong> Yalnızca cihazınızda. Oyunu silerseniz ilerlemeniz de silinir.</li>
-<li><strong>Reklam gizlilik seçimimi nasıl değiştiririm?</strong> Oyunun Ayarlar → “Gizlilik seçenekleri” bölümünden; izleme için iOS Ayarlar → Gizlilik ve Güvenlik → İzleme.</li>
-</ul>
-<p><a href="index.html#tr">Gizlilik Politikası</a></p>
-</section>
-<section id="en">
-<h1>Support — Konteyner Swap</h1>
-<p>Need help with Konteyner Swap? Email <a href="mailto:emrmob7@gmail.com">emrmob7@gmail.com</a> and include your device model, iOS version and the level number if your question is about a level. We usually reply within 2 business days.</p>
-<h2>Common questions</h2>
-<ul>
-<li><strong>A purchase did not arrive.</strong> Open the Shop in the game and tap Restore purchases at the bottom. If it still does not appear, email us with the date of the purchase.</li>
-<li><strong>Where is my progress saved?</strong> On your device only. Deleting the game deletes your progress.</li>
-<li><strong>How do I change ad privacy choices?</strong> In the game's Settings (Privacy options), and for tracking in iOS Settings → Privacy &amp; Security → Tracking.</li>
-</ul>
-<p><a href="index.html#en">Privacy Policy</a></p>
-</section>
+<main>
+  <article id="tr" lang="tr">
+    <header>
+      <nav aria-label="Dil">
+        <strong>Kargello</strong>
+        <a href="#en" lang="en" hreflang="en">English</a>
+      </nav>
+    </header>
+    <div class="content">
+      <h1>Oyun desteği</h1>
+      <p class="meta">iOS &amp; iPadOS · 1.0.2 (25) · <time datetime="2026-12-18">18 Aralık 2026</time></p>
+      <p class="lead">Yardım için <a href="mailto:emrmob7@gmail.com?subject=Kargello%20Destek">emrmob7@gmail.com</a> adresine yazın. Sorun oluşmadan hemen önce ne yaptığınızı, cihaz modelinizi ve sistem sürümünüzü belirtin. Varsa bölüm veya sefer numarasını da ekleyin.</p>
+      <p>Parola, doğrulama kodu veya kart bilgisi göndermeyin. Ekran görüntüsü paylaşırsanız önce kişisel bilgilerinizi gizleyin.</p>
+
+      <h2>Satın aldığım ürün gelmedi. Ne yapmalıyım?</h2>
+      <p>Aynı ürünü tekrar satın almayın. İnternet bağlantınızı kontrol edin ve oyunu yeniden açın. Apple’dan ödeme onayı aldıysanız ancak ürün hâlâ görünmüyorsa ürün adını ve satın alma tarihini bize yazın.</p>
+      <p>Altın ve güçlendirici paketleri tüketilebilir ürünlerdir. <strong>Mağaza → Satın alımları geri yükle</strong> yalnızca geri yüklenebilen ürünler içindir. Satın alma sırasında kullandığınız Apple hesabıyla giriş yapın. <a href="https://support.apple.com/tr-tr/108096">Apple’ın satın alma yardımını</a> inceleyebilir veya <a href="https://reportaproblem.apple.com/">Apple’dan para iadesi talep edebilirsiniz</a>.</p>
+
+      <h2>İlerlememi nasıl korurum?</h2>
+      <p>Bölümler, Aktarma seferleri ve oyun bakiyeniz cihazda otomatik kaydedilir. Uygulamayı silerseniz yerel kayıt da silinir. Oyun bu kaydı cihazlar arasında eşitlemez. Satın alımları geri yüklemek oyun kaydını geri getirmez. Bir sorun yaşarsanız uygulamayı silmeden önce bize yazın.</p>
+
+      <h2>Aktarma’da yükleme durdu. Nasıl devam ederim?</h2>
+      <p>Bir sıranın en önündeki konteynere, ardından o rengi bekleyen trene, tıra veya uçağa dokunun. Her aracın yük listesini soldan sağa tamamlayın.</p>
+      <p>İhtiyacınız olan yük arkadaysa öndeki konteyneri <strong>Beklet</strong> alanına taşıyın. Bu alana tek konteyner sığar. Sırası geldiğinde bekleyen konteynere ve araca dokunun. Hiçbir yük uymuyorsa <strong>Geri al</strong> ile önceki hamleyi değiştirin. Aktarma’da can kaybetmezsiniz.</p>
+
+      <h2>Seferi tekrar bitirince neden altın gelmedi?</h2>
+      <p>12 seferin her biri ilk tamamlandığında 15 altın kazandırır. Tamamladığınız seferleri <strong>Seferler</strong> menüsünden yeniden oynayabilirsiniz.</p>
+
+      <h2>Benzer renkleri nasıl ayırt edebilirim?</h2>
+      <p><strong>Ayarlar → Şekilleri göster</strong> seçeneğini açın. Aynı ekrandan <strong>Büyük metin</strong> ve <strong>Hareketi azalt</strong> seçeneklerini de kullanabilirsiniz.</p>
+      <footer><a href="index.html#tr">Kargello gizlilik politikası</a></footer>
+    </div>
+  </article>
+  <article id="en" lang="en">
+    <header>
+      <nav aria-label="Language">
+        <strong>Kargello</strong>
+        <a href="#tr" lang="tr" hreflang="tr">Türkçe</a>
+      </nav>
+    </header>
+    <div class="content">
+      <h1>Game support</h1>
+      <p class="meta">iOS &amp; iPadOS · 1.0.2 (25) · <time datetime="2026-12-18">December 18, 2026</time></p>
+      <p class="lead">For help, email <a href="mailto:emrmob7@gmail.com?subject=Kargello%20Support">emrmob7@gmail.com</a>. Tell us what you did just before the issue, your device model and your operating system version. Include the level or contract number if relevant.</p>
+      <p>Leave out passwords, verification codes and card details. If you share a screenshot, hide personal information first.</p>
+
+      <h2>What if my purchase hasn’t arrived?</h2>
+      <p>Don’t buy the item again. Check your internet connection and reopen the game. If Apple confirmed your payment and the item is still missing, email us the item name and purchase date.</p>
+      <p>Gold and booster packs are consumable. <strong>Shop → Restore purchases</strong> only works for eligible purchases. Sign in with the same Apple Account you used to buy the item. You can also <a href="https://support.apple.com/en-us/108096">check Apple’s purchase troubleshooting guide</a> or <a href="https://reportaproblem.apple.com/">request a refund from Apple</a>.</p>
+
+      <h2>How can I keep my progress?</h2>
+      <p>The game saves levels, Relay contracts and your balance on your device automatically. Deleting the app removes your local save. The game does not sync progress between devices. Restoring purchases will not bring back a saved game. If you have trouble, contact us before deleting the app.</p>
+
+      <h2>How do I get unstuck in Relay?</h2>
+      <p>Tap the front container in a lane, then tap a train, truck or plane that needs its color. Fill each vehicle’s list from left to right.</p>
+      <p>If the container you need is behind another, move the front one to <strong>Hold</strong>. There’s room for one container. When its color is next, tap it and then the vehicle. If nothing fits, tap <strong>Undo</strong> and try a different move. You won’t lose lives in Relay.</p>
+
+      <h2>Why didn’t I earn gold on a replay?</h2>
+      <p>Each of the 12 contracts awards 15 gold the first time you finish it. You can replay completed routes from <strong>Contracts</strong>.</p>
+
+      <h2>How can I tell similar colors apart?</h2>
+      <p>Turn on <strong>Settings → Show shapes</strong>. You can also enable <strong>Large text</strong> and <strong>Reduce motion</strong> on the same screen.</p>
+      <footer><a href="index.html#en">Kargello privacy policy</a></footer>
+    </div>
+  </article>
+</main>
 </body>
 </html>
